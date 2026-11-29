@@ -8,22 +8,22 @@ This is a minimum template for developing Npm package.
 
 ```sh
 # ✨ Auto-detect
-npx nypm install @heyq02/library-template
+npx nypm install @jdfe/jnpm-library-template
 
 # npm
-npm install @heyq02/library-template
+npm install @jdfe/jnpm-library-template
 
 # yarn
-yarn add @heyq02/library-template
+yarn add @jdfe/jnpm-library-template
 
 # pnpm
-pnpm add @heyq02/library-template
+pnpm add @jdfe/jnpm-library-template
 
 # bun
-bun install @heyq02/library-template
+bun install @jdfe/jnpm-library-template
 
 # deno
-deno install npm:@heyq02/library-template
+deno install npm:@jdfe/jnpm-library-template
 ```
 
 <!-- /automd -->
