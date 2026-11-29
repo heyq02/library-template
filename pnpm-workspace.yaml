@@ -5,9 +5,15 @@ catalog:
   vite-plus: 1.8.0
 minimumReleaseAgeExclude:
   - '@heyq02/*'
+  - '@jdfe/*'
+  - '@jd/*'
+  - '@jmfe/*'
 overrides:
   vite@*: 'catalog:'
 registries:
   default: https://registry.npmjs.org/
   '@heyq02': https://npm.pkg.github.com/
+  '@jdfe': http://registry.m.jd.com/
+  '@jd': http://registry.m.jd.com/
+  '@jmfe': http://registry.m.jd.com/
 saveExact: true

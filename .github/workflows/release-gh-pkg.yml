@@ -14,4 +14,4 @@ jobs:
       packages: write
     with:
       github-package-publish: true
-      github-package-scope: '@heyq02'
+      github-package-scope: '@jnpm-projects'
