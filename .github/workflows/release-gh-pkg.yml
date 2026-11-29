@@ -13,5 +13,5 @@ jobs:
       contents: write
       packages: write
     with:
-      github-package-publish: true
+      github-package-publish: false
       github-package-scope: '@jnpm-projects'
