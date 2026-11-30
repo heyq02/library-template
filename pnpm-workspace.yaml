@@ -7,6 +7,7 @@ minimumReleaseAgeExclude:
   - '@jdfe/*'
 overrides:
   vite@*: 'catalog:'
+publishBranch: 'jd'
 registries:
   default: https://registry.npmjs.org/
   '@jdfe': http://registry.m.jd.com/
