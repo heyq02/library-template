@@ -7,7 +7,7 @@ minimumReleaseAgeExclude:
   - '@dada/*'
 overrides:
   vite@*: 'catalog:'
-publishBranch: 'jd'
+publishBranch: 'jd|main|master'
 registries:
   default: https://registry.npmjs.org/
   '@dada': http://registry.m.jd.com/
