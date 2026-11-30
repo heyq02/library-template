@@ -1,5 +1,5 @@
 {
-  "name": "@heyq02/library-template",
+  "name": "@jdfe/jnpm-project-template",
   "version": "0.0.1-beta.3",
   "license": "MIT",
   "files": [
@@ -11,7 +11,7 @@
     "./package.json": "./package.json"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "registry": "http://registry.m.jd.com"
   },
   "scripts": {
     "prepublishOnly": "vp pack"

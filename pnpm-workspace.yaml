@@ -4,10 +4,10 @@ catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
   vite-plus: 1.8.0
 minimumReleaseAgeExclude:
-  - '@heyq02/*'
+  - '@jdfe/*'
 overrides:
   vite@*: 'catalog:'
 registries:
   default: https://registry.npmjs.org/
-  '@heyq02': https://npm.pkg.github.com/
+  '@jdfe': http://registry.m.jd.com/
 saveExact: true
