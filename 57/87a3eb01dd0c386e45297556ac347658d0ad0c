@@ -1,0 +1,16 @@
+.github/workflows/coverage.yml
+  h_a57efa94f24ca5 1,8
+.github/workflows/unit-test.yml.yml
+  h_a57efa94f24ca5 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5787a3eb01dd0c386e45297556ac347658d0ad0c",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
