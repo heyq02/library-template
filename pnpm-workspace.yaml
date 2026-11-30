@@ -4,11 +4,11 @@ catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
   vite-plus: 1.8.0
 minimumReleaseAgeExclude:
-  - '@jdfe/*'
+  - '@dada/*'
 overrides:
   vite@*: 'catalog:'
 publishBranch: 'jd'
 registries:
   default: https://registry.npmjs.org/
-  '@jdfe': http://registry.m.jd.com/
+  '@dada': http://registry.m.jd.com/
 saveExact: true

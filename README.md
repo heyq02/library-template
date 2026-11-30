@@ -8,22 +8,22 @@ This is a minimum template for developing Npm package.
 
 ```sh
 # ✨ Auto-detect
-npx nypm install @jdfe/jnpm-project-template
+npx nypm install @dada/jnpm-project-template
 
 # npm
-npm install @jdfe/jnpm-project-template
+npm install @dada/jnpm-project-template
 
 # yarn
-yarn add @jdfe/jnpm-project-template
+yarn add @dada/jnpm-project-template
 
 # pnpm
-pnpm add @jdfe/jnpm-project-template
+pnpm add @dada/jnpm-project-template
 
 # bun
-bun install @jdfe/jnpm-project-template
+bun install @dada/jnpm-project-template
 
 # deno
-deno install npm:@jdfe/jnpm-project-template
+deno install npm:@dada/jnpm-project-template
 ```
 
 <!-- /automd -->
