@@ -13,4 +13,5 @@ jobs:
       contents: write
       packages: write
     with:
-      github-package-publish: false
+      github-package-publish: true
+      github-package-scope: '@dada'
