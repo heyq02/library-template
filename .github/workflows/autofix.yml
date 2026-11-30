@@ -6,6 +6,6 @@ on:
 
 jobs:
   autofix:
-    uses: heyq02/workflows/.github/workflows/autofix.yml@main
+    uses: sxzz/workflows/.github/workflows/autofix.yml@vp
     permissions:
       contents: read
