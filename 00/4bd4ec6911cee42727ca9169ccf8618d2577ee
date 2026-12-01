@@ -1,0 +1,14 @@
+.github/workflows/release.yml
+  h_a57efa94f24ca5 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "004bd4ec6911cee42727ca9169ccf8618d2577ee",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
