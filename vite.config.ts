@@ -23,7 +23,7 @@ export default liangmi({
   },
   run: {
     tasks: {
-      app: 'vpx --env-file=.env.test ./src/app.ts'
+      example: 'vpx --env-file=.env.test ./src/example.ts'
     }
   }
 })
