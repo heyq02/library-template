@@ -11,4 +11,5 @@ jobs:
     with:
       publish: true
     permissions:
+      contents: write
       id-token: write
