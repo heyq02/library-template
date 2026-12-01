@@ -6,3 +6,5 @@ on:
 jobs:
   test:
     uses: sxzz/workflows/.github/workflows/coverage.yml@vp
+  permissions:
+    id-token: write
