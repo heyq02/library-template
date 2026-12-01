@@ -6,5 +6,3 @@ on:
 jobs:
   test:
     uses: sxzz/workflows/.github/workflows/coverage.yml@vp
-    with:
-      coverage: true
