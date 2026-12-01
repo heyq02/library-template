@@ -10,3 +10,5 @@ jobs:
     uses: sxzz/workflows/.github/workflows/release.yml@vp
     with:
       publish: true
+    permissions:
+      id-token: write
