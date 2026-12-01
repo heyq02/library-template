@@ -14,7 +14,8 @@
     "registry": "https://npm.pkg.github.com"
   },
   "scripts": {
-    "prepublishOnly": "vp pack"
+    "build": "vp pack",
+    "prepublishOnly": "vp run build"
   },
   "dependencies": {
     "consola": "3.4.2"
