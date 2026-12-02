@@ -48,14 +48,14 @@
     "bumpp": "12.3.0",
     "publint": "0.3.25",
     "typescript": "7.0.2",
-    "vite-plus": "catalog:"
+    "vite-plus": "1.8.0"
   },
   "devEngines": {
     "packageManager": {
-      "name": "pnpm",
-      "version": "12.21.0",
+      "name": "npm",
+      "version": "11.19.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "npm@11.19.0"
 }
