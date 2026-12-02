@@ -1,0 +1,16 @@
+package-lock.json
+  h_a57efa94f24ca5 1-4510
+package.json
+  h_a57efa94f24ca5 51,55-56,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a4bab69aa90d21fcfc435c52295f4a7b61706dc",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
