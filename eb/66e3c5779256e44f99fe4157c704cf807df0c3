@@ -1,0 +1,14 @@
+package.json
+  h_a57efa94f24ca5 54-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eb66e3c5779256e44f99fe4157c704cf807df0c3",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
