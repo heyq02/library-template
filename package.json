@@ -10,7 +10,7 @@
   "homepage": "https://github.com/heyq02/library-template#readme",
   "bugs": {
     "url": "https://github.com/heyq02/library-template/issues",
-    "email": "example@npmjs.com"
+    "email": "heyq02@qq.com"
   },
   "license": "MIT",
   "author": "Yongqi (Ari) He <heyq02@qq.com> (https://heyq02.com)",
@@ -18,6 +18,7 @@
     "type": "git",
     "url": "git+https://github.com/heyq02/library-template.git"
   },
+  "funding": "https://github.com/sponsors/heyq02/",
   "files": [
     "dist"
   ],
