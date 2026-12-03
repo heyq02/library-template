@@ -40,6 +40,7 @@
     "lint": "vp lint",
     "lint:fix": "vp lint --fix",
     "prepublishOnly": "vp run build",
+    "release": "bumpp -r",
     "test": "vp test"
   },
   "dependencies": {
