@@ -47,7 +47,7 @@ consola.log(fn())
 
 <!-- /automd -->
 
-<!-- automd:fetch url="gh:heyq02/heyq02/main/snippets/readme-contrib-vp.md" -->
+<!-- automd:fetch url="gh:unjs/.github/main/snippets/readme-contrib-node-pnpm.md" -->
 
 ## Contribution
 
@@ -55,9 +55,10 @@ consola.log(fn())
   <summary>Local development</summary>
 
 - Clone this repository
-- Install the latest version of [Vite Plus](https://viteplus.dev/guide/)
-- Install dependencies using `vp install`
-- Run tests using `vp dev` or `vp test`
+- Install the latest LTS version of [Node.js](https://nodejs.org/en/)
+- Enable [Corepack](https://github.com/nodejs/corepack) using `corepack enable`
+- Install dependencies using `pnpm install`
+- Run tests using `pnpm dev` or `pnpm test`
 
 </details>
 
