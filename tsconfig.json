@@ -1,15 +1,15 @@
 {
   "extends": "@tsconfig/node24/tsconfig.json",
   "compilerOptions": {
-    "target": "esnext",
-    "lib": ["es2023"],
-    "moduleResolution": "nodenext",
-    "resolveJsonModule": true,
-    "noUnusedLocals": true,
-    "declaration": true,
-    "noEmit": true,
-    "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
+    // "target": "esnext",
+    // "lib": ["es2023"],
+    // "moduleResolution": "nodenext",
+    // "resolveJsonModule": true,
+    // "noUnusedLocals": true,
+    // "declaration": true,
+    // "noEmit": true,
+    // "allowImportingTsExtensions": true,
+    // "verbatimModuleSyntax": true,
     "paths": {
       "@/*": ["./src/*"]
     }
