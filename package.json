@@ -23,8 +23,7 @@
   ],
   "type": "module",
   "exports": {
-    ".": "./dist/index.mjs",
-    "./package.json": "./package.json"
+    ".": "./dist/index.js"
   },
   "publishConfig": {
     "access": "public",
@@ -40,6 +39,7 @@
   "devDependencies": {
     "@arethetypeswrong/core": "0.18.5",
     "@liangmi/vp-config": "1.0.1",
+    "@microsoft/api-extractor": "7.60.2",
     "@tsconfig/node24": "24.0.6",
     "@types/node": "26.6.6",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
@@ -47,6 +47,7 @@
     "automd": "0.4.3",
     "bumpp": "12.3.0",
     "publint": "0.3.25",
+    "rstack": "0.9.5",
     "typescript": "7.0.2",
     "vite-plus": "1.8.0"
   },
