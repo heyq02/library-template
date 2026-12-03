@@ -5,4 +5,4 @@ on:
 
 jobs:
   test:
-    uses: sxzz/workflows/.github/workflows/unit-test.yml@vp
+    uses: sxzz/workflows/.github/workflows/unit-test.yml@main

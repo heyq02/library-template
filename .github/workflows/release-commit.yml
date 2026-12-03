@@ -5,4 +5,4 @@ on:
 
 jobs:
   test:
-    uses: sxzz/workflows/.github/workflows/release-commit.yml@vp
+    uses: sxzz/workflows/.github/workflows/release-commit.yml@main
