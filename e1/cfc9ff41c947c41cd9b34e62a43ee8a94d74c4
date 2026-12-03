@@ -1,0 +1,18 @@
+pnpm-lock.yaml
+  h_a57efa94f24ca5 1572-1573,1585,1612-1613,1635,1825,2238-2239,2384-2385,2416-2417,2549,2565,2569-2570,2610-2611,2661-2662
+tests/index.test.ts
+  h_a57efa94f24ca5 3
+vite.config.ts
+  h_a57efa94f24ca5 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e1cfc9ff41c947c41cd9b34e62a43ee8a94d74c4",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
