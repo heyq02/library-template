@@ -23,7 +23,8 @@
   ],
   "type": "module",
   "exports": {
-    ".": "./dist/index.js"
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
   },
   "publishConfig": {
     "access": "public",
@@ -52,10 +53,10 @@
   },
   "devEngines": {
     "packageManager": {
-      "name": "npm",
-      "version": "11.19.0",
+      "name": "pnpm",
+      "version": "10.34.9",
       "onFail": "download"
     }
   },
-  "packageManager": "npm@11.19.0"
+  "packageManager": "pnpm@10.34.9"
 }
