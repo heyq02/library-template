@@ -51,15 +51,17 @@
     "vite-plus": "1.8.0"
   },
   "devEngines": {
-    "runtime": [{
-      "name": "node",
-      "version": "24"
-    }],
     "packageManager": {
       "name": "pnpm",
       "version": "10.34.9",
       "onFail": "download"
-    }
+    },
+    "runtime": [
+      {
+        "name": "node",
+        "version": "24"
+      }
+    ]
   },
   "packageManager": "pnpm@10.34.9"
 }
