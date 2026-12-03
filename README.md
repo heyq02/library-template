@@ -1,12 +1,10 @@
 # library-template
 
-<!-- automd:badges color="yellow" license codecov bundlephobia packagephobia -->
+<!-- automd:badges color="yellow" license packagephobia -->
 
 [![npm version](https://img.shields.io/npm/v/@heyq02/library-template?color=yellow)](https://npmjs.com/package/@heyq02/library-template)
 [![npm downloads](https://img.shields.io/npm/dm/@heyq02/library-template?color=yellow)](https://npm.chart.dev/@heyq02/library-template)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/@heyq02/library-template?color=yellow)](https://bundlephobia.com/package/@heyq02/library-template)
 [![install size](https://badgen.net/packagephobia/install/@heyq02/library-template?color=yellow)](https://packagephobia.com/result?p=@heyq02/library-template)
-[![codecov](https://img.shields.io/codecov/c/gh/heyq02/library-template?color=yellow)](https://codecov.io/gh/heyq02/library-template)
 [![license](https://img.shields.io/github/license/heyq02/library-template?color=yellow)](https://github.com/heyq02/library-template/blob/main/LICENSE)
 
 <!-- /automd -->
@@ -44,7 +42,7 @@ deno install npm:@heyq02/library-template
 <!-- automd:file src="./src/example.ts" code -->
 
 ```ts [example.ts]
-import consola from 'consola'
+import { consola } from 'consola'
 
 import { fn } from '@/index.ts'
 
