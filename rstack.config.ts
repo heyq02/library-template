@@ -1,4 +1,4 @@
-import { define } from "rstack"
+import { define } from 'rstack'
 
 define.lib({
   dts: {

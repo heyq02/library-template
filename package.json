@@ -30,8 +30,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "build": "vp pack",
-    "prepublishOnly": "vp run build"
+    "build": "rs lib",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "consola": "3.4.2"
