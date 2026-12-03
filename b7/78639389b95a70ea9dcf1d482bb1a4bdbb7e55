@@ -1,0 +1,16 @@
+package.json
+  h_a57efa94f24ca5 36
+pnpm-lock.yaml
+  h_a57efa94f24ca5 1836-1837,1984-1985,2190-2191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b778639389b95a70ea9dcf1d482bb1a4bdbb7e55",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
