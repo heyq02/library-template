@@ -20,10 +20,5 @@ export default liangmi({
   test: {
     alias,
     disableConsoleIntercept: true
-  },
-  run: {
-    tasks: {
-      example: 'vpx --env-file=.env.test ./src/example.ts'
-    }
   }
 })
