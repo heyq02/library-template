@@ -34,6 +34,9 @@
     "build": "vp pack",
     "check:fix": "vp check --fix",
     "example": "vpx --env-file=.env.test ./src/example.ts",
+    "format": "vp fmt",
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
     "prepublishOnly": "vp run build"
   },
   "dependencies": {
