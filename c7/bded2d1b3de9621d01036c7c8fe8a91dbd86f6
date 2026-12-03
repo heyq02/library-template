@@ -1,0 +1,22 @@
+.github/workflows/autofix.yml
+  h_a57efa94f24ca5 9
+.github/workflows/coverage.yml
+  h_a57efa94f24ca5 8
+.github/workflows/release-commit.yml
+  h_a57efa94f24ca5 8
+.github/workflows/release.yml
+  h_a57efa94f24ca5 10
+.github/workflows/unit-test.yml.yml
+  h_a57efa94f24ca5 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c7bded2d1b3de9621d01036c7c8fe8a91dbd86f6",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
