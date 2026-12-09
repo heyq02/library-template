@@ -23,7 +23,7 @@
   "scripts": {
     "build": "vp pack",
     "coverage": "vp test --coverage",
-    "example": "vpx --env-file=.env.test ./src/example.ts",
+    "example": "vpx ./src/example.ts",
     "lint": "vp check",
     "prepublishOnly": "vp run build",
     "test": "vp test",
