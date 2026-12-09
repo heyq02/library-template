@@ -2,8 +2,8 @@
 
 [![Open on npmx.dev](https://npmx.dev/api/registry/badge/version/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
 [![Open on npmx.dev](https://npmx.dev/api/registry/badge/downloads/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
-[![Open on npmx.dev](https://npmx.dev/api/registry/badge/size/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
 [![Open on npmx.dev](https://npmx.dev/api/registry/badge/license/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
+[![Open on npmx.dev](https://npmx.dev/api/registry/badge/updated/@heyq02/library-template)](https://npmx.dev/package/@heyq02/library-template)
 
 This is a minimum template for developing Npm package.
 
@@ -40,7 +40,7 @@ deno install npm:@heyq02/library-template
 ```ts [example.ts]
 import { consola } from 'consola'
 
-import { fn } from '@/index.ts'
+import { fn } from '@/index.js'
 
 consola.log(fn())
 ```
