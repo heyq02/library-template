@@ -1,6 +1,6 @@
 {
   "name": "@heyq02/library-template",
-  "version": "0.0.1-beta.14",
+  "version": "0.0.1-beta.15",
   "description": "This is a minimum template for developing Npm package.",
   "keywords": [
     "library",
