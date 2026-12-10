@@ -1,0 +1,16 @@
+LICENSE
+  h_a57efa94f24ca5 3,21
+README.md
+  h_a57efa94f24ca5 6,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e146a268dc726d0008eee29635015e630b0b7253",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
